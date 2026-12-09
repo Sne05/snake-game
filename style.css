@@ -1,0 +1,130 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #101820;
+    font-family: Arial, sans-serif;
+    color: white;
+}
+
+.game-container {
+    width: 450px;
+    padding: 25px;
+    background: #1b2838;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 10px 35px #0005;
+}
+
+header h1 {
+    color: #65e572;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #aab7c4;
+    font-size: 14px;
+}
+
+.score-board {
+    display: flex;
+    justify-content: space-around;
+    margin: 25px 0;
+}
+
+.score-box {
+    background: #26394d;
+    padding: 12px 25px;
+    border-radius: 10px;
+}
+
+.score-box span {
+    color: #aab7c4;
+    font-size: 13px;
+}
+
+.score-box h2 {
+    color: #65e572;
+    margin-top: 5px;
+}
+
+.game-board {
+    width: 350px;
+    height: 350px;
+    margin: auto;
+    background-color: #111d29;
+    background-image:
+        linear-gradient(#26394d 1px, transparent 1px),
+        linear-gradient(90deg, #26394d 1px, transparent 1px);
+    background-size: 25px 25px;
+    border: 3px solid #65e572;
+    border-radius: 8px;
+    position: relative;
+    overflow: hidden;
+}
+
+.snake {
+    position: absolute;
+    top: 150px;
+    left: 75px;
+    display: flex;
+}
+
+.snake-head,
+.snake-body {
+    width: 25px;
+    height: 25px;
+    background: #65e572;
+    border: 2px solid #111d29;
+    border-radius: 5px;
+}
+
+.snake-head {
+    background: #a2ff75;
+}
+
+.food {
+    width: 18px;
+    height: 18px;
+    background: #ff5252;
+    border-radius: 50%;
+    position: absolute;
+    top: 75px;
+    left: 225px;
+    box-shadow: 0 0 10px #ff5252;
+}
+
+.game-controls {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    background: #65e572;
+    color: #101820;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #a2ff75;
+}
+
+.instructions {
+    color: #aab7c4;
+    font-size: 13px;
+    line-height: 1.8;
+}
